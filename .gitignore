@@ -1,0 +1,12 @@
+.DS_Store
+
+# Keep official PDFs local unless redistribution permission is confirmed.
+official-materials/**/*.pdf
+
+# Future app build outputs.
+node_modules/
+dist/
+.next/
+out/
+coverage/
+
